@@ -1,6 +1,10 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
+// import 'bootstrap/dist/css/bootstrap.css'
+// index.js ya App.js ke top mein add karo
+import 'bootstrap/dist/css/bootstrap.min.css';
+// import 'bootstrap/dist/js/bootstrap/bundle'
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 

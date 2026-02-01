@@ -2,6 +2,10 @@
   text-align: center;
 }
 
+.ap {
+  display: flex;
+}
+
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -32,7 +36,267 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
+  }
+}
+
+.compon {
+  display: flex;
+  flex-direction: column;
+  background-color: antiquewhite;
+  width: 300px;
+}
+
+.parent {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.menu {
+  width: 80%;
+  height: 100vh;
+  background-color: yellow;
+  text-align: left;
+  position: fixed;
+  left: -100%;
+  transition: 0.8s;
+}
+
+.menu ul li {
+  list-style-type: none;
+  padding: 10px 0px;
+}
+
+.activemenu {
+  left: 0%;
+}
+
+/* button{
+  position: absolute;
+  right: 10px;
+} */
+
+/* .formtag {
+  width: 100%;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+
+}
+
+.formtag input {
+  width: 30%;
+  border-radius: 10px;
+  padding: 10px;
+  outline: none;
+  border: none;
+  border: 1px solid #61dafb;
+  color: #61dafb;
+}
+
+.formtag button {
+  width: 13%;
+  border-radius: 10px;
+  padding: 10px;
+  outline: none;
+  border: 1px solid #61dafb;
+  color: #61dafb;
+}
+
+.whole ul {
+
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.whole ul li {
+  width: 70%;
+  display: flex;
+  justify-content: space-between; */
+/* gap: 20px; */
+/* list-style-type: none; */
+/* border: 2px solid black; */
+/* margin-bottom: 10px;
+  background-color: #282c34;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: larger;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.whole ul li span{
+cursor: pointer;
+font-size: larger;
+}
+
+.lineCss{
+text-decoration: line-through;
+} */
+
+
+/* .linethrough{
+  text-decoration: line-through;
+  background-color: yellow;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+} */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.parent {
+  min-height: 100vh;
+  width: 100%;
+  background: #f5f7fb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* ---------- FORM ---------- */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 600px;
+}
+
+input,
+select {
+  flex: 1;
+  min-width: 150px;
+  padding: 10px;
+  font-size: 14px;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+form button {
+  padding: 10px 16px;
+}
+
+/* ---------- BUTTON GROUP ---------- */
+.btn {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 8px 14px;
+  cursor: pointer;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+/* ---------- LIST ---------- */
+.scroll {
+  width: 100%;
+  max-width: 500px;
+  height: 220px;
+  overflow-y: auto;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  background: #fff;
+
+}
+
+.li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  gap: 10px;
+  border: none;
+  outline: none;
+}
+
+.btnactive {
+  color: white;
+  background-color: black;
+}
+
+li {
+  list-style: none;
+  font-size: 16px;
+  word-break: break-word;
+}
+
+.li div button {
+  background: #ef4444;
+}
+
+.li div button:hover {
+  background: #dc2626;
+}
+
+.li div {
+  display: flex;
+  gap: 5px;
+}
+
+/* ---------- MOBILE (small screens) ---------- */
+@media (max-width: 480px) {
+  form {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    overflow-x: scroll;
+    flex-wrap: nowrap;
+    padding-left: 56px;
+    padding-right: 0px;
+  }
+
+  input,
+  select,
+  form button {
+    width: 100%;
+  }
+
+  .li div {
+    display: flex;
+    gap: 5px;
   }
 }
